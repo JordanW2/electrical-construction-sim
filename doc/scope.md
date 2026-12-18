@@ -1,16 +1,16 @@
 # Project Scope
 
 ## Project
-Two-story, 40,000 sq ft (20,000 sq ft per floor) commercial office building in a suburban Atlanta business park. New construction, steel frame with slab-on-grade, shell complete before electrical rough-in begins.
+- Two-story, 2,000 sq ft (1,000 sq ft per floor) House in a suburban Atlanta neighborhood. New construction, wooden frame with slab-on-grade, shell complete before electrical rough-in begins.
 
 ## Electrical Scope Included
-- 480/277V, 3-phase, 1,600A service entrance and main switchgear
+- Main breaker 200 A with sub feeders for dedicated roles 
 - Feeders to one distribution panel per floor
-- 208/120V step-down transformers and branch panels (4 per floor)
-- Branch circuit wiring and conduit (EMT and MC cable)
-- LED lighting and lighting controls (occupancy sensors, dimming in conference rooms)
+- 1 lighting circuit per 600 sq ft
+- 1 receptacle circuit per 500 sq ft
+- LED lighting and lighting controls
 - Receptacles and dedicated equipment circuits
-- Addressable fire alarm system
+- Interconnected smoke and CO detectors
 - Grounding, testing, commissioning, and final inspection
 
 ## Excluded
@@ -20,18 +20,17 @@ Two-story, 40,000 sq ft (20,000 sq ft per floor) commercial office building in a
 - Emergency generator
 
 ## Budget
-Approximately $1.0 million electrical contract (baseline estimate, including 10% overhead and 8% profit).
+Approximately $14,800 electrical contract (baseline estimate, including 10% overhead and 8% profit).
 
 ## Duration
-26 weeks, from mobilization to final inspection.
+10 weeks, from mobilization to final inspection.
 
 ## Crew
-Peak crew of 12 electricians (1 foreman, 5 journeymen, 4 apprentices, 2 helpers) plus 1 project manager.
+Peak crew of  electricians 3 (1 foreman, 2 apprentices) plus 1 project manager.
 
-## Key Risks
-- Switchgear lead time of 16-20 weeks
+## Key Risk
 - Electrician availability during peak rough-in
-- Tenant layout changes causing change orders
+- Homeowner changes causing change orders
 - Failed or delayed inspections
 - Material price swings (copper, conduit)
 
